@@ -12,7 +12,7 @@ source:
   sha256: 4361424308d85d51ea0898d62dea0b7c30a52c01d1062db0714f99f0f83597ca
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
